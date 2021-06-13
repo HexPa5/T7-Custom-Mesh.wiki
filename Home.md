@@ -5,7 +5,6 @@ So to make this tool working for other games simply naviagate to the Obj_Creator
 * From_Hex_String_To_Float_string(string s)
 
 So I assume you need change .uasset bytes values of mesh vertices/faces and it's math for Upk/Pak of your game etc...
-
 Then rename file extension from Uasset to Upk or Pak in 
 * Open_Uasset_File()
 * Dialog_Save_Uasset()
